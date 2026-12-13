@@ -10,6 +10,7 @@
         background-color: white !important ;
         padding: 1em ;
         margin: auto ;
+        float: center ;
         display: inline-flex;
         text-align: center ;
     }
